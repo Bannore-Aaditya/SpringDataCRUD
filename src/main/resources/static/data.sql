@@ -1,0 +1,1 @@
+insert into Teacher (id, name, address, position1) values (10,'a','a','a');
